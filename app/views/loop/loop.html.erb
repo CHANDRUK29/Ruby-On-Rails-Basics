@@ -1,0 +1,44 @@
+<h1> Loop Example </h1>
+
+<h2>Languages:</h2>
+
+
+<p style='color:red; font-weight:bold; text-decoration: underline;'>loop example</p>
+<% @languages.each do |lang| %>
+  <p><%= lang %></p>
+<% end %>
+
+<p style='color:red; font-weight:bold; text-decoration: underline;'> loop with ul example</p>
+<ul>
+<% @languages.each do |lang|%>
+    <li><%= lang %></li>
+    <% end %>
+</ul>
+
+
+<p style='color:red; font-weight:bold; text-decoration: underline;'>loop with index</p>
+<% @languages.each_with_index do |lang,i|%>
+    <p><strong>Language <%=i+1%>:</strong><%= lang %></p>
+    <% end %>
+
+
+<p style='color:red; font-weight:bold; text-decoration: underline;'> Hash loop with example</p>
+
+<% @student.each do |key,value|%> 
+    <p><strong><%= key.capitalize %>:</strong><%= value %></p>
+<%end%>
+
+<p style='color:red; font-weight:bold; text-decoration: underline;'>5 times Loop (Repeating something)</p>
+<% 5.times do |i| %>
+  <p>Repeat <%= i + 1 %> times</p>
+<% end %>
+
+
+<p style='color:red; font-weight:bold; text-decoration: underline;'>Number Ranges (1.upto, 10.downto, step)</p>
+<% 1.upto(5) do |num| %>
+  <p>Number: <%= num %></p>
+<% end %>
+
+<% 5.downto(1) do |num| %>
+  <p>Reverse: <%= num %></p>
+<% end %>
