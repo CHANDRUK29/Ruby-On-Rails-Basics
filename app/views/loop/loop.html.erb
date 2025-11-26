@@ -42,3 +42,10 @@
 <% 5.downto(1) do |num| %>
   <p>Reverse: <%= num %></p>
 <% end %>
+
+<p style='color:red; font-weight:bold; text-decoration: underline;'>Nav Items</p>
+<nav>
+  <% @menu.each do |item| %>
+    <%= link_to item, "/" + item.downcase %>
+  <% end %>
+</nav>
