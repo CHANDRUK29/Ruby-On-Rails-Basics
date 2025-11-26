@@ -49,3 +49,12 @@
     <%= link_to item, "/" + item.downcase %>
   <% end %>
 </nav>
+
+<p style='color:red; font-weight:bold; text-decoration: underline;'>Looping with Conditions</p>
+<% @languages.each do |lang| %>
+    <% if lang == "Ruby" %>
+    <p style='color:purple;'><%= lang %> (Favorite)</p>
+    <% else %>
+    <p><%= lang %></p>
+    <% end %>
+<% end %>
